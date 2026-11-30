@@ -559,7 +559,7 @@ wheels = [
 [[package]]
 name = "fastapi-shopapi"
 version = "0.1.0"
-source = { editable = "fastapi-shopapi" }
+source = { virtual = "fastapi-shopapi" }
 dependencies = [
     { name = "alembic" },
     { name = "fastapi" },
